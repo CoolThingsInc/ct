@@ -6,7 +6,7 @@ Releases of a CoolThings product from the terminal: wait for a push to come out,
 
 ```sh
 mise settings set github.credential_command "gh auth token"  # once: this repository is private
-mise use -g github:CoolThingsInc/ct
+mise use -g 'github:CoolThingsInc/ct[minimum_release_age=0s]'  # 0s: without the day mise waits before it takes a new release
 ct login
 ```
 
